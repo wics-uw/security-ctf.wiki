@@ -1,4 +1,4 @@
-_**Violation of these rules will result in removal from the game and in the case of a Code of Conduct violation temporary ban or permanent expulsion from future WiCS events.**_
+_**Violation of these rules will result in removal from the game and in the case of a Code of Conduct violation a temporary ban or permanent expulsion from future WiCS events.**_
 
 
 1. The [Code of Conduct](wics.uwaterloo.ca/code-of-conduct) is in effect at all times.

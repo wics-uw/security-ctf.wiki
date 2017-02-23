@@ -131,6 +131,9 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - https://www.techwalla.com/articles/how-can-i-view-a-sites-ssl-certificate
 - https://en.wikipedia.org/wiki/Certificate_authority
 
+#### OWASP
+- https://www.owasp.org/index.php/Main_Page
+
 #### Sandboxing
 - https://wiki.mozilla.org/Security/Sandbox
 

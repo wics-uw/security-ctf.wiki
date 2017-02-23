@@ -6,7 +6,7 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - [Networking](#networking)
 - [Tools](#tools)
 - [Vulnerabilities](#vulnerabilities) 
-- [Web Security](#web-security)
+- [Security](#security)
 - [Very Important Information](#very-important-information)
 
 

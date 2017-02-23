@@ -5,6 +5,7 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - [Misc](#misc)
 - [Networking](#networking)
 - [Tools](#tools)
+- [Vulnerabilities](#vulnerabilities) 
 - [Web Security](#web-security)
 - [Very Important Information](#very-important-information)
 
@@ -43,8 +44,13 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - http://www.asciitable.com/
 - http://unix.stackexchange.com/questions/98948/ascii-binary-tools
 
+#### CrySP Lab
+
+- https://crysp.uwaterloo.ca/
+
 #### XOR
 - https://en.wikipedia.org/wiki/Exclusive_or
+
 
 # Networking
 
@@ -71,13 +77,21 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - https://en.wikipedia.org/wiki/Traceroute
 - https://www.digitalocean.com/community/tutorials/how-to-use-traceroute-and-mtr-to-diagnose-network-issues
 
-# Web Security
+# Vulnerabilities 
+
+#### Common Vulnerabilities and Exposures
+- https://cve.mitre.org/cgi-bin/cvename.cgi?name=cve-2014-0160
+
+# Security
 
 #### Certificates
 
 - https://www.techwalla.com/articles/how-can-i-view-a-sites-ssl-certificate
 - https://en.wikipedia.org/wiki/Certificate_authority
 
+#### Sandboxing
+
+- https://wiki.mozilla.org/Security/Sandbox
 
 
 # Very Important Information

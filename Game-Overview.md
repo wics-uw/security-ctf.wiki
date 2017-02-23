@@ -5,8 +5,7 @@ If you're completely unfamiliar with CTFs (Capture the Flags), you should read [
 - [Gameplay](#gameplay)
  - [Objective](#objective)
  - [The Board](#the-board)
- - [Quiz Questions](#quiz-questions)
- - [Flags](#flags)
+ - [Questions](#questions)
 
 - [Scoring](#scoring)
 
@@ -20,12 +19,18 @@ The objective is for you and your teammates to answer the most questions correct
 
 ## The Board
 
-## Quiz Questions
+## Questions
 
-No points are lost for incorrect answers. 
+There are 3 types of questions: Quizzes and Flags. 
 
-## Flags
+### Quizzes
 
-If you answer a flag question incorrectly, you will lose points.
+These are the easiest questions. Answers are typically one word to a short sentence.
+
+### Flags
+
+Flags are multi-part challenges that you have to put together to find the final answer. The end goal of the question is to recover the 'flag' that you can submit for points. 
 
 # Scoring
+
+Quiz questions are worth 10 points and Flag questions are worth 20 points. 

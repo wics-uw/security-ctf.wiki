@@ -6,6 +6,7 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - [Networking](#networking)
 - [Tools](#tools)
 - [Web Security](#web-security)
+- [Very Important Information](#very-important-information)
 
 
 # Cryptography
@@ -79,4 +80,7 @@ Here's a list of resources to help you out! If you're really stuck on a question
 
 
 
+# Very Important Information
 
+
+[VERY IMPORTANT INFORMATION](https://www.wired.com/2014/08/how-to-use-your-cat-to-hack-your-neighbors-wi-fi/)

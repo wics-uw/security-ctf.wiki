@@ -21,15 +21,19 @@ The objective is for you and your teammates to answer the most questions correct
 
 ## Questions
 
-There are 3 types of questions: Quizzes and Flags. 
+There are two types of questions: Quizzes and Flags. 
 
 ### Quizzes
 
-These are the easiest questions. Answers are typically one word to a short sentence.
+These are the easiest questions. Answers are typically one word to a short sentence. 
+
+You won't be deducted points for answering quiz questions incorrectly.
 
 ### Flags
 
 Flags are multi-part challenges that you have to put together to find the final answer. The end goal of the question is to recover the 'flag' that you can submit for points. 
+
+You'll lose points for answering flags incorrectly so be careful!
 
 # Scoring
 

@@ -18,15 +18,12 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - https://en.wikipedia.org/wiki/Caesar_cipher
 
 #### CBC-MAC
-
 - https://en.wikipedia.org/wiki/CBC-MAC
 
 #### Data Encryption Standard
-
 - https://en.wikipedia.org/wiki/Data_Encryption_Standard
 
-#### Diffie-Hellman Key Exchange 
-
+#### Diffie-Hellman Key Exchange
 - https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
 
 #### Double Transposition Cipher 
@@ -36,7 +33,6 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - https://en.wikipedia.org/wiki/Feistel_cipher
 
 #### Known Plaintext Attack
-
 - https://en.wikipedia.org/wiki/Known-plaintext_attack
 
 #### One Time Pad
@@ -46,7 +42,6 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - https://en.wikipedia.org/wiki/RSA_(cryptosystem)
 
 #### Shamir's Secret Sharing 
-
 - https://en.wikipedia.org/wiki/Shamir's_Secret_Sharing
 
 #### Vigenère Cipher
@@ -55,16 +50,13 @@ Here's a list of resources to help you out! If you're really stuck on a question
 # Linux
 
 #### Permissions 
-
 - https://www.digitalocean.com/community/tutorials/an-introduction-to-linux-permissions
 
 #### Processes 
-
 - https://www.cyberciti.biz/faq/show-all-running-processes-in-linux/
 - http://superuser.com/questions/632979/if-i-know-the-pid-number-of-a-process-how-can-i-get-its-name
 
 #### XXD
-
 - http://linuxcommand.org/man_pages/xxd1.html
 
 
@@ -73,19 +65,24 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - http://www.asciitable.com/
 - http://unix.stackexchange.com/questions/98948/ascii-binary-tools
 
-#### CrySP Lab
+#### Brainfuck
+- https://en.wikipedia.org/wiki/Brainfuck
 
+#### CrySP Lab
 - https://crysp.uwaterloo.ca/
 
 
-
 #### Leet
-
 - https://en.wikipedia.org/wiki/Leet
 
-#### Morse
+#### Malboge
+- https://en.wikipedia.org/wiki/Malbolge
 
+#### Morse
 - https://en.wikipedia.org/wiki/Morse_code
+
+#### Whitespace 
+- https://en.wikipedia.org/wiki/Whitespace_(programming_language)
 
 #### XOR
 - https://en.wikipedia.org/wiki/Exclusive_or
@@ -99,15 +96,12 @@ Here's a list of resources to help you out! If you're really stuck on a question
 # Tools
 
 #### CAT
-
 - http://www.linfo.org/cat.html
 
 #### CHMOD
-
 - http://www.thegeekstuff.com/2010/06/chmod-command-examples
 
 #### GIMP
-
 - https://www.gimp.org/
 
 #### Putty
@@ -128,20 +122,16 @@ Here's a list of resources to help you out! If you're really stuck on a question
 # Security
 
 #### ARP Spoofing
-
 - https://en.wikipedia.org/wiki/ARP_spoofing
 
 #### DNS Spoofing 
-
 - https://en.wikipedia.org/wiki/DNS_spoofing
 
 #### Certificates
-
 - https://www.techwalla.com/articles/how-can-i-view-a-sites-ssl-certificate
 - https://en.wikipedia.org/wiki/Certificate_authority
 
 #### Sandboxing
-
 - https://wiki.mozilla.org/Security/Sandbox
 
 

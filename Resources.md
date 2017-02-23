@@ -48,9 +48,7 @@ Here's a list of resources to help you out! If you're really stuck on a question
 
 - https://crysp.uwaterloo.ca/
 
-#### GIMP
 
-- https://www.gimp.org/
 
 #### Leet
 
@@ -78,6 +76,10 @@ Here's a list of resources to help you out! If you're really stuck on a question
 #### CHMOD
 
 - http://www.thegeekstuff.com/2010/06/chmod-command-examples
+
+#### GIMP
+
+- https://www.gimp.org/
 
 #### Putty
 - http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html

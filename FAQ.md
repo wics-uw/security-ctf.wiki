@@ -7,6 +7,6 @@ We've compiled a list of [[Resources]] and if you still need help, don't hesitat
 
 ## I'm sure my answer is correct, but it keeps saying that it's wrong. 
 
-Currently the framework only accepts exact string matches as correct. Ask an organizer to help you out. 
+Currently the framework only accepts exact string matches as correct. We know this is annoying and we're working on a fix. Ask an organizer to help you out. 
 
 

@@ -47,7 +47,7 @@ Here's a list of resources to help you out! If you're really stuck on a question
 
 # Networking
 
-### Interfaces and Protocols
+#### Interfaces and Protocols
 - https://www.digitalocean.com/community/tutorials/an-introduction-to-networking-terminology-interfaces-and-protocols 
 
 # Tools

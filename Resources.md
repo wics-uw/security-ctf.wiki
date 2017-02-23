@@ -48,6 +48,18 @@ Here's a list of resources to help you out! If you're really stuck on a question
 
 - https://crysp.uwaterloo.ca/
 
+#### GIMP
+
+- https://www.gimp.org/
+
+#### Leet
+
+- https://en.wikipedia.org/wiki/Leet
+
+#### Morse
+
+- https://en.wikipedia.org/wiki/Morse_code
+
 #### XOR
 - https://en.wikipedia.org/wiki/Exclusive_or
 

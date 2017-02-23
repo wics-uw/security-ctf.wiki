@@ -11,17 +11,46 @@ Here's a list of resources to help you out! If you're really stuck on a question
 
 
 # Cryptography
+#### Advanced Encryption Standard 
+- https://en.wikipedia.org/wiki/Advanced_Encryption_Standard
+
 #### Caesar Cipher
 - https://en.wikipedia.org/wiki/Caesar_cipher
 
+#### CBC-MAC
+
+- https://en.wikipedia.org/wiki/CBC-MAC
+
+#### Data Encryption Standard
+
+- https://en.wikipedia.org/wiki/Data_Encryption_Standard
+
+#### Diffie-Hellman Key Exchange 
+
+- https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange
+
 #### Double Transposition Cipher 
 - http://www.pbs.org/wgbh/nova/decoding/doubtrans.html
+
+#### Feistel Cipher 
+- https://en.wikipedia.org/wiki/Feistel_cipher
+
+#### Known Plaintext Attack
+
+- https://en.wikipedia.org/wiki/Known-plaintext_attack
 
 #### One Time Pad
 - https://en.wikipedia.org/wiki/One-time_pad
 
 #### RSA
 - https://en.wikipedia.org/wiki/RSA_(cryptosystem)
+
+#### Shamir's Secret Sharing 
+
+- https://en.wikipedia.org/wiki/Shamir's_Secret_Sharing
+
+#### Vigenère Cipher
+- https://en.wikipedia.org/wiki/Vigen%C3%A8re_cipher
 
 # Linux
 
@@ -97,6 +126,14 @@ Here's a list of resources to help you out! If you're really stuck on a question
 - https://cve.mitre.org/cgi-bin/cvename.cgi?name=cve-2014-0160
 
 # Security
+
+#### ARP Spoofing
+
+- https://en.wikipedia.org/wiki/ARP_spoofing
+
+#### DNS Spoofing 
+
+- https://en.wikipedia.org/wiki/DNS_spoofing
 
 #### Certificates
 

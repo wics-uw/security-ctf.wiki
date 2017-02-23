@@ -1,5 +1,13 @@
 Here's a list of resources to help you out! If you're really stuck on a question, don't hesitate to ask an organizer for help.
 
+- [Cryptography](#cryptography)
+- [Linux](#linux)
+- [Misc](#misc)
+- [Networking](#networking)
+- [Tools](#tools)
+- [Web Security](#web-security)
+
+
 # Cryptography
 #### Caesar Cipher
 - https://en.wikipedia.org/wiki/Caesar_cipher
@@ -15,15 +23,60 @@ Here's a list of resources to help you out! If you're really stuck on a question
 
 # Linux
 
-# Networking
+#### Permissions 
+
+- https://www.digitalocean.com/community/tutorials/an-introduction-to-linux-permissions
+
+#### Processes 
+
+- https://www.cyberciti.biz/faq/show-all-running-processes-in-linux/
+- http://superuser.com/questions/632979/if-i-know-the-pid-number-of-a-process-how-can-i-get-its-name
+
+#### XXD
+
+- http://linuxcommand.org/man_pages/xxd1.html
+
 
 # Misc
 #### ASCII
 - http://www.asciitable.com/
+- http://unix.stackexchange.com/questions/98948/ascii-binary-tools
 
 #### XOR
 - https://en.wikipedia.org/wiki/Exclusive_or
 
-# Networking 
+# Networking
+
+### Interfaces and Protocols
+- https://www.digitalocean.com/community/tutorials/an-introduction-to-networking-terminology-interfaces-and-protocols 
 
 # Tools
+
+#### CAT
+
+- http://www.linfo.org/cat.html
+
+#### CHMOD
+
+- http://www.thegeekstuff.com/2010/06/chmod-command-examples
+
+#### Putty
+- http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
+
+#### SSH
+- https://www.digitalocean.com/community/tutorials/how-to-use-ssh-to-connect-to-a-remote-server-in-ubuntu
+
+#### Traceroute
+- https://en.wikipedia.org/wiki/Traceroute
+- https://www.digitalocean.com/community/tutorials/how-to-use-traceroute-and-mtr-to-diagnose-network-issues
+
+# Web Security
+
+#### Certificates
+
+- https://www.techwalla.com/articles/how-can-i-view-a-sites-ssl-certificate
+- https://en.wikipedia.org/wiki/Certificate_authority
+
+
+
+

@@ -71,6 +71,9 @@ Here's a list of resources to help you out! If you're really stuck on a question
 #### CrySP Lab
 - https://crysp.uwaterloo.ca/
 
+#### Google Zero Day Project 
+- https://googleprojectzero.blogspot.ca/
+- https://goo.gl/wMPKyD
 
 #### Leet
 - https://en.wikipedia.org/wiki/Leet

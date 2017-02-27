@@ -68,6 +68,11 @@ Here's a list of resources to help you out! If you're really stuck on a question
 #### Brainfuck
 - https://en.wikipedia.org/wiki/Brainfuck
 
+#### CloudBleed
+- https://blog.cloudflare.com/incident-report-on-memory-leak-caused-by-cloudflare-parser-bug/
+- https://bugs.chromium.org/p/project-zero/issues/detail?id=1139
+- https://github.com/pirate/sites-using-cloudflare
+
 #### CrySP Lab
 - https://crysp.uwaterloo.ca/
 
@@ -80,6 +85,9 @@ Here's a list of resources to help you out! If you're really stuck on a question
 
 #### Malboge
 - https://en.wikipedia.org/wiki/Malbolge
+
+#### Morris Worm
+- https://en.wikipedia.org/wiki/Morris_worm
 
 #### Morse
 - https://en.wikipedia.org/wiki/Morse_code
